@@ -1,0 +1,4 @@
+project_id = "gold-signal-live"
+
+[functions.market]
+verify_jwt = false
